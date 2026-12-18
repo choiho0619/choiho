@@ -1,0 +1,71 @@
+/* ==========================================================================
+   choiho.com — long-form article pages (startup whitepaper)
+   Requires tokens.css + main.css. Reuses the homepage tokens, header, footer
+   and buttons; only the reading layout and the existing article markup
+   (h2/h3/p/ul/ol/blockquote/pre/.roadmap-grid/.step-card) are styled here.
+   ========================================================================== */
+
+.ch-guide__main { padding: 72px 0 128px; }
+.ch-guide__inner { max-width: 780px; margin: 0 auto; }
+
+/* Back links */
+.ch-guide__crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.ch-guide__crumbs .ch-link--icon { font-size: 14px; }
+.ch-guide__back .ch-ic { transform: scaleX(-1); }
+
+/* Title block */
+.ch-guide__head { margin-top: 56px; padding-bottom: 48px; border-bottom: 1px solid var(--ch-line); }
+.ch-guide__head .ch-section-title { margin-top: 20px; }
+.ch-guide__sub { margin-top: 20px; color: var(--ch-body); }
+
+/* Article body — existing markup, unchanged */
+.ch-prose { --highlight: var(--ch-gold-text); margin-top: 56px; font-size: var(--ch-t-body-lg); line-height: 1.9; color: var(--ch-body); }
+.ch-prose h2 { margin: 64px 0 0; font-family: var(--ch-font-serif-kr); font-size: 30px; line-height: 1.4; font-weight: 600; letter-spacing: -.015em; color: var(--ch-ink); }
+.ch-prose > h2:first-child { margin-top: 0; }
+.ch-prose h3 { margin: 40px 0 0; font-family: var(--ch-font-serif-kr); font-size: 22px; line-height: 1.45; font-weight: 600; color: var(--ch-ink); }
+.ch-prose p { margin: 16px 0 0; }
+.ch-prose ul, .ch-prose ol { margin: 16px 0 0; padding-left: 1.4em; }
+.ch-prose ul { list-style: disc; }
+.ch-prose ol { list-style: decimal; }
+.ch-prose li { margin-top: 8px; padding-left: 4px; }
+.ch-prose li::marker { color: var(--ch-gold-text); }
+.ch-prose a { color: var(--ch-gold-text); text-decoration: underline; text-underline-offset: 3px; }
+.ch-prose strong { color: var(--ch-ink); }
+.ch-prose blockquote { margin: 32px 0 0; padding: 20px 24px; border-left: 3px solid var(--ch-gold); border-radius: 0 var(--ch-r-panel) var(--ch-r-panel) 0; background: var(--ch-chip); font-family: var(--ch-font-serif-kr); font-size: 20px; line-height: 1.7; color: var(--ch-ink); }
+.ch-prose pre { margin: 20px 0 0; padding: 20px 24px; overflow-x: auto; border: 1px solid var(--ch-line); border-radius: var(--ch-r-panel); background: var(--ch-card); font: 400 14px/1.8 var(--ch-font-mono); color: var(--ch-ink); }
+.ch-prose code { font-family: var(--ch-font-mono); font-size: .9em; }
+.ch-prose img { max-width: 100%; height: auto; margin: 24px 0 0; border-radius: var(--ch-r-image); }
+
+/* Contents page: roadmap cards (same look as the homepage cards) */
+.ch-prose .roadmap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ch-col-gap); margin-top: 40px; }
+.ch-prose .step-card { display: flex; align-items: flex-start; gap: 20px; padding: 28px; border: 1px solid var(--ch-line); border-radius: var(--ch-r-card); background: var(--ch-card); color: var(--ch-ink); text-decoration: none; transition: border-color .3s ease-out, transform .4s var(--ch-ease); }
+@media (hover: hover) { .ch-prose .step-card:hover { border-color: var(--ch-gold); transform: translateY(-4px); } }
+.ch-prose .step-num { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border: 1px solid var(--ch-gold); border-radius: 50%; font: 500 15px var(--ch-font-mono); color: var(--ch-gold-text); }
+.ch-prose .step-info h3 { margin: 0; font-size: 21px; }
+.ch-prose .step-info p { margin-top: 8px; font-size: var(--ch-t-body-sm); line-height: 1.75; color: var(--ch-body); }
+
+/* Previous / next */
+.ch-guide__nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--ch-line); }
+.ch-guide__nav .ch-btn--ghost { height: 56px; padding: 0 24px; font-size: 15px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ch-prose .step-card { transition: none; }
+  .ch-prose .step-card:hover { transform: none; }
+}
+
+@media (max-width: 767px) {
+  .ch-guide__main { padding: 40px 0 88px; }
+  .ch-guide__head { margin-top: 36px; padding-bottom: 32px; }
+  .ch-guide__sub { margin-top: 14px; }
+  .ch-prose { margin-top: 40px; font-size: var(--ch-t-body-sm); line-height: 1.85; }
+  .ch-prose h2 { margin-top: 48px; font-size: 24px; }
+  .ch-prose h3 { margin-top: 32px; font-size: 19px; }
+  .ch-prose blockquote { padding: 16px 18px; font-size: 17px; }
+  .ch-prose pre { padding: 16px; font-size: 13px; }
+  .ch-prose .roadmap-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 28px; }
+  .ch-prose .step-card { gap: 16px; padding: 20px; }
+  .ch-prose .step-num { width: 36px; height: 36px; font-size: 13px; }
+  .ch-prose .step-info h3 { font-size: 18px; }
+  .ch-guide__nav { flex-direction: column-reverse; align-items: stretch; margin-top: 56px; }
+  .ch-guide__nav .ch-btn { height: auto; min-height: 52px; padding: 14px 22px; white-space: normal; text-align: center; }
+}

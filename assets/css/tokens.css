@@ -1,0 +1,156 @@
+/* ==========================================================================
+   CHOI HO Brand Tokens — v1.0 (2026-12)
+   Source of truth: Claude Design canvas "CHOI HO — choiho.com 리디자인"
+   Structure follows Simple Design System (4px spacing scale, line icons).
+   Color, type, motion are CHOI HO-specific.
+   All tokens are prefixed --ch- to avoid collisions with the existing site.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand palette (fixed, mode-independent) ---- */
+  --ch-navy: #14283D;        /* Deep Navy — featured section, cards, window */
+  --ch-wood: #805C3D;        /* Warm Wood — footer top rule, desk */
+  --ch-ivory: #F1EDE4;       /* Warm Ivory — light background */
+  --ch-gold: #C2A36B;        /* Muted Gold — accent only (<=5% of a screen) */
+  --ch-charcoal: #26313C;    /* Charcoal — light-mode body text */
+  --ch-walnut: #221911;      /* Footer background */
+  --ch-phone-bezel: #0B1622;
+  --ch-navy-disc: #1A3350;
+
+  /* ---- Fixed surfaces (same in both modes) ---- */
+  --ch-feature-bg: var(--ch-navy);
+  --ch-feature-ink: #F1EDE4;
+  --ch-feature-body: #C8CCD0;
+  --ch-feature-muted: #A9B2BC;
+  --ch-feature-line: rgba(241, 237, 228, 0.16);
+  --ch-footer-ink: #F1EDE4;
+  --ch-footer-body: #D8CBB4;
+  --ch-footer-muted: #B3A792;
+  --ch-footer-line: rgba(241, 237, 228, 0.14);
+  --ch-gold-deep: #7A5C28;   /* gold text on ivory surfaces (contrast) */
+  --ch-paper: #F8F5EE;
+  --ch-paper-2: #E9E3D7;
+  --ch-slate-text: #56606A;
+
+  /* ---- Typography ---- */
+  --ch-font-serif: 'Noto Serif', 'Noto Serif KR', Georgia, serif;
+  --ch-font-serif-kr: 'Noto Serif KR', 'Noto Serif', Georgia, serif;
+  --ch-font-sans: 'Inter', 'Noto Sans KR', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ch-font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale — desktop (mobile overrides below) */
+  --ch-t-display: 148px;       /* CHOI HO. */
+  --ch-t-message: 46px;        /* hero message */
+  --ch-t-section: 60px;        /* section titles */
+  --ch-t-contact: 72px;        /* contact title */
+  --ch-t-feature: 96px;        /* LucaBible title */
+  --ch-t-lead: 26px;           /* about lead */
+  --ch-t-slogan: 30px;         /* LucaBible slogan */
+  --ch-t-card-lg: 34px;        /* PrintFarmStudio card */
+  --ch-t-card: 30px;           /* other card titles */
+  --ch-t-body-lg: 17px;
+  --ch-t-body: 16px;
+  --ch-t-body-sm: 15px;
+  --ch-t-small: 14px;
+  --ch-t-label: 12px;          /* mono labels, +0.2em tracking, uppercase */
+
+  /* ---- Spacing (SDS 4px scale) ---- */
+  --ch-s-1: 4px;
+  --ch-s-2: 8px;
+  --ch-s-3: 12px;
+  --ch-s-4: 16px;
+  --ch-s-6: 24px;
+  --ch-s-8: 32px;
+  --ch-s-12: 48px;
+  --ch-s-16: 64px;
+  --ch-s-24: 96px;
+  --ch-s-section: 136px;
+
+  /* ---- Layout ---- */
+  --ch-container: 1440px;
+  --ch-pad-x: 80px;
+  --ch-col-gap: 24px;
+
+  /* ---- Radius ---- */
+  --ch-r-cover: 4px;
+  --ch-r-image: 8px;
+  --ch-r-panel: 12px;
+  --ch-r-card: 16px;
+  --ch-r-pill: 999px;
+  --ch-r-arch: 260px 260px 12px 12px;   /* signature arched window */
+
+  /* ---- Motion ---- */
+  --ch-ease: cubic-bezier(.2, .7, .2, 1);
+  --ch-dur-rise: 1s;
+  --ch-dur-hover: .35s;
+}
+
+/* ---- Semantic tokens: DARK (default) ---- */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ch-bg: #0E1B29;
+  --ch-bg-alt: #122334;
+  --ch-card: #152A40;
+  --ch-ink: #F1EDE4;
+  --ch-body: #C8CCD0;
+  --ch-muted: #97A0A9;
+  --ch-line: rgba(241, 237, 228, 0.14);
+  --ch-gold-text: #C2A36B;
+  --ch-btn-bg: #C2A36B;
+  --ch-btn-ink: #14283D;
+  --ch-chip: rgba(241, 237, 228, 0.07);
+  --ch-slot: rgba(241, 237, 228, 0.06);
+  --ch-ghost: rgba(241, 237, 228, 0.28);
+}
+
+/* ---- Semantic tokens: LIGHT ---- */
+[data-theme="light"] {
+  color-scheme: light;
+  --ch-bg: #F1EDE4;
+  --ch-bg-alt: #E9E3D7;
+  --ch-card: #F8F5EE;
+  --ch-ink: #14283D;
+  --ch-body: #26313C;
+  --ch-muted: #56606A;
+  --ch-line: rgba(20, 40, 61, 0.16);
+  --ch-gold-text: #7A5C28;
+  --ch-btn-bg: #14283D;
+  --ch-btn-ink: #F1EDE4;
+  --ch-chip: rgba(20, 40, 61, 0.06);
+  --ch-slot: rgba(20, 40, 61, 0.06);
+  --ch-ghost: rgba(20, 40, 61, 0.3);
+}
+
+/* ---- Mobile scale (designed at 390px) ---- */
+@media (max-width: 767px) {
+  :root {
+    --ch-t-display: 68px;
+    --ch-t-message: 28px;
+    --ch-t-section: 38px;
+    --ch-t-contact: 36px;
+    --ch-t-feature: 60px;
+    --ch-t-lead: 20px;
+    --ch-t-slogan: 24px;
+    --ch-t-card-lg: 24px;
+    --ch-t-card: 24px;
+    --ch-t-body-lg: 16px;
+    --ch-t-label: 11px;
+    --ch-s-section: 80px;
+    --ch-pad-x: 24px;
+    --ch-r-arch: 200px 200px 12px 12px;
+  }
+}
+
+/* ---- Tablet (not separately designed; interpolated) ---- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  :root {
+    --ch-t-display: 112px;
+    --ch-t-message: 36px;
+    --ch-t-section: 48px;
+    --ch-t-contact: 56px;
+    --ch-t-feature: 76px;
+    --ch-pad-x: 48px;
+    --ch-s-section: 112px;
+  }
+}

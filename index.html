@@ -1,298 +1,478 @@
-<!DOCTYPE html>
-<html lang="ko" data-theme="dark">
+<!doctype html>
+<html lang="ko" data-theme="dark" data-lang="ko">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2HE87NL09E"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-2HE87NL09E');
-  </script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>최호 | 버스 기사가 만든 AI 자동화 비즈니스</title>
-  <!-- SEO -->
-  <meta name="description" content="버스 기사로 10년, IT 인프라 엔지니어로 7년. 지금은 AI 툴로 혼자 콘텐츠 플랫폼을 돌립니다. 1인 비즈니스 포트폴리오." />
-  <!-- OG -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://choiho.com/" />
-  <meta property="og:title" content="최호 | 버스 기사가 만든 AI 자동화 비즈니스" />
-  <meta property="og:description" content="버스 기사로 10년, IT 인프라 엔지니어로 7년. 지금은 AI 툴로 혼자 콘텐츠 플랫폼을 돌립니다." />
-  <meta property="og:image" content="https://choiho.com/og-profile.jpg" />
-  <meta property="og:locale" content="ko_KR" />
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="최호 | 버스 기사가 만든 AI 자동화 비즈니스" />
-  <meta name="twitter:description" content="버스 기사로 10년, IT 인프라 엔지니어로 7년. 지금은 AI 툴로 혼자 콘텐츠 플랫폼을 돌립니다." />
-  <meta name="twitter:image" content="https://choiho.com/og-profile.jpg" />
-
-  <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon-192.png">
-  <link rel="stylesheet" href="css/style.css?v=1.0.3" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2HE87NL09E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2HE87NL09E');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHOI HO — 신앙으로 방향을 정하고, 기술로 가능성을 만들다</title>
+<meta name="description" content="독립 개발자·크리에이터·작가 최호(CHOI HO). LucaBible, PrintFarmStudio, LucaWave, LucaReading, 그리고 집필 프로젝트.">
+<link rel="canonical" href="https://choiho.com/">
+<!-- OG -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://choiho.com/">
+<meta property="og:title" content="CHOI HO — 신앙으로 방향을 정하고, 기술로 가능성을 만들다">
+<meta property="og:description" content="독립 개발자·크리에이터·작가 최호(CHOI HO). LucaBible, PrintFarmStudio, LucaWave, LucaReading, 그리고 집필 프로젝트.">
+<meta property="og:image" content="https://choiho.com/og-profile.jpg">
+<meta property="og:locale" content="ko_KR">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CHOI HO — 신앙으로 방향을 정하고, 기술로 가능성을 만들다">
+<meta name="twitter:description" content="독립 개발자·크리에이터·작가 최호(CHOI HO). LucaBible, PrintFarmStudio, LucaWave, LucaReading, 그리고 집필 프로젝트.">
+<meta name="twitter:image" content="https://choiho.com/og-profile.jpg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<meta name="theme-color" content="#0E1B29">
+<!-- Theme bootstrap: runs before paint to avoid a flash of the wrong theme -->
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('ch-theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') {
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/main.css">
 </head>
-<body data-theme="dark">
+<body class="ch-body">
 
-  <!-- Navigation Bar -->
-  <nav class="navbar">
-    <div class="container navbar-container">
-      <a href="index.html" class="nav-logo">choiho<span>.com</span></a>
-      
-      <ul class="nav-menu">
-        <li><a href="index.html" class="nav-link active" data-ko="홈" data-en="Home">홈</a></li>
-        <li><a href="about.html" class="nav-link" data-ko="소개" data-en="About">소개</a></li>
-        <li><a href="portfolio.html" class="nav-link" data-ko="포트폴리오" data-en="Portfolio">포트폴리오</a></li>
-        <li><a href="https://blog.naver.com/yaho0619" target="_blank" rel="noopener noreferrer" class="nav-link" data-ko="블로그" data-en="Blog">블로그</a></li>
-        <li><a href="contact.html" class="nav-link" data-ko="문의" data-en="Contact">문의</a></li>
+<!-- Icon sprite: Feather-style line icons (Feather, MIT License) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-feather" viewBox="0 0 24 24"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><path d="M16 8L2 22M17.5 15H9"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></symbol>
+</svg>
+
+<a class="ch-skip" href="#main" data-i18n="a11y.skip">본문 바로가기</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="ch-header">
+  <div class="ch-container ch-header__inner">
+    <a class="ch-logo" href="#top">CHOI HO<span class="ch-dot">.</span></a>
+
+    <nav class="ch-nav" id="ch-nav" aria-label="주 메뉴" data-i18n-attr="aria-label:nav.label">
+      <ul class="ch-nav__list">
+        <li><a class="ch-nav__link" href="#top" aria-current="page">Home</a></li>
+        <li><a class="ch-nav__link" href="#about">About</a></li>
+        <li><a class="ch-nav__link" href="#projects">Projects</a></li>
+        <li><a class="ch-nav__link" href="#writing">Writing</a></li>
+        <li><a class="ch-nav__link" href="#creative">Creative</a></li>
+        <li><a class="ch-nav__link" href="#contact">Contact</a></li>
       </ul>
-      
-      <div class="nav-actions">
-        <!-- Language Switcher -->
-        <div class="nav-lang">
-          <button class="nav-lang-btn active" id="lang-ko">KOR</button>
-          <span>|</span>
-          <button class="nav-lang-btn" id="lang-en">ENG</button>
-        </div>
-        
-        <!-- Dark/Light Theme Toggle -->
-        <button class="icon-btn" id="theme-toggle-btn" aria-label="테마 변경">🌙</button>
-        
-        <!-- Mini Games Dropdown -->
-        <div class="game-menu-wrapper">
-          <button class="icon-btn" aria-label="미니게임">🎮</button>
-          <div class="game-dropdown">
-            <a href="index.html?game=tetris" class="game-link" data-game="tetris">🧱 테트리스</a>
-            <a href="index.html?game=omok" class="game-link" data-game="omok">⚫ 오목</a>
-            <a href="index.html?game=sudoku" class="game-link" data-game="sudoku">🔢 수도쿠</a>
-          </div>
-        </div>
+    </nav>
 
-        <!-- Mobile Hamburger Menu Toggle -->
-        <button class="nav-toggle" id="nav-toggle" aria-label="메뉴 토글">
-          <span class="nav-toggle-icon"></span>
-        </button>
+    <div class="ch-header__actions">
+      <div class="ch-lang" role="group" aria-label="언어 선택" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="ch-lang__btn" data-lang-set="ko" aria-pressed="true">KO</button>
+        <button type="button" class="ch-lang__btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="ch-icon-btn ch-theme-toggle" data-theme-toggle aria-label="테마 전환">
+        <svg class="ch-ic ch-ic--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ch-ic ch-ic--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="ch-btn ch-btn--ghost ch-header__contact" href="#contact">Contact</a>
+      <button type="button" class="ch-icon-btn ch-menu-toggle" data-menu-toggle aria-controls="ch-nav" aria-expanded="false" aria-label="메뉴 열기" data-i18n-attr="aria-label:nav.open">
+        <svg class="ch-ic ch-ic--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="ch-ic ch-ic--close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================ 1. HERO ============================ -->
+<section id="top" class="ch-hero" aria-labelledby="hero-title">
+  <div class="ch-container ch-hero__grid">
+    <div class="ch-hero__intro">
+      <p class="ch-eyebrow ch-r1">INDEPENDENT DEVELOPER<span class="ch-hide-m"> · </span><br class="ch-only-m">CREATOR · WRITER</p>
+      <h1 id="hero-title" class="ch-hero__name ch-r1">CHOI HO<span class="ch-dot">.</span></h1>
+      <div class="ch-hero__byline ch-r2">
+        <span class="ch-hero__kr">최호</span>
+        <span class="ch-rule ch-draw" aria-hidden="true"></span>
+        <span class="ch-mono-note">BUCHEON, KOREA</span>
+      </div>
+      <p class="ch-hero__message ch-r3" data-i18n="hero.message">신앙으로 방향을 정하고,<br>기술로 가능성을 만들다.</p>
+    </div>
+
+    <figure class="ch-hero__art ch-r2">
+      <div class="ch-window">
+        <svg class="ch-window__svg" viewBox="0 0 500 660" preserveAspectRatio="xMidYMax slice" role="img" aria-label="새벽빛이 드는 서재 창문, 창살이 십자 모양을 이룬다" data-i18n-attr="aria-label:hero.artAlt">
+          <defs>
+            <linearGradient id="ch-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A5F86"/><stop offset="0.55" stop-color="#22405F"/><stop offset="1" stop-color="#182F48"/></linearGradient>
+            <linearGradient id="ch-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1EDE4" stop-opacity="0.16"/><stop offset="1" stop-color="#F1EDE4" stop-opacity="0"/></linearGradient>
+            <linearGradient id="ch-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#946C49"/><stop offset="1" stop-color="#5E422B"/></linearGradient>
+          </defs>
+          <rect width="500" height="660" fill="#14283D"/>
+          <path d="M70 520 L70 240 A180 180 0 0 1 430 240 L430 520 Z" fill="url(#ch-sky)"/>
+          <circle cx="338" cy="150" r="2.4" fill="#E8D3A4"/>
+          <circle cx="168" cy="196" r="1.4" fill="#E8D3A4" opacity="0.7"/>
+          <circle cx="372" cy="232" r="1.2" fill="#E8D3A4" opacity="0.6"/>
+          <path d="M70 360 Q160 330 250 352 T430 340 L430 520 L70 520 Z" fill="#14283D" opacity="0.55"/>
+          <g class="ch-beam"><path d="M70 520 L430 520 L392 660 L-60 660 Z" fill="url(#ch-beam)"/></g>
+          <path d="M70 520 L70 240 A180 180 0 0 1 430 240 L430 520 Z" fill="none" stroke="#C2A36B" stroke-width="2.5"/>
+          <path d="M88 520 L88 242 A162 162 0 0 1 412 242 L412 520" fill="none" stroke="#C2A36B" stroke-opacity="0.35" stroke-width="1"/>
+          <line x1="250" y1="62" x2="250" y2="520" stroke="#C2A36B" stroke-width="3"/>
+          <line x1="70" y1="258" x2="430" y2="258" stroke="#C2A36B" stroke-width="3"/>
+          <rect x="44" y="518" width="412" height="12" rx="2" fill="#805C3D"/>
+          <rect x="0" y="588" width="500" height="72" fill="url(#ch-desk)"/>
+          <rect x="0" y="588" width="500" height="2" fill="#B08A62" opacity="0.6"/>
+          <path d="M92 584 Q132 570 172 578 L172 588 L92 588 Z" fill="#F1EDE4"/>
+          <path d="M172 578 Q212 570 252 584 L252 588 L172 588 Z" fill="#E4DCCB"/>
+          <line x1="172" y1="577" x2="172" y2="588" stroke="#C2A36B" stroke-width="1"/>
+          <rect x="318" y="568" width="118" height="20" rx="2" fill="#26313C"/>
+          <rect x="326" y="552" width="102" height="16" rx="2" fill="#805C3D"/>
+          <rect x="322" y="538" width="110" height="14" rx="2" fill="#C2A36B"/>
+          <rect x="322" y="538" width="110" height="2" fill="#F1EDE4" opacity="0.3"/>
+        </svg>
+      </div>
+      <figcaption class="ch-hero__caption"><span data-i18n="hero.caption">FIG. 01 — 서재, 새벽의 빛</span><span>FAITH · TECHNOLOGY · CREATION</span></figcaption>
+    </figure>
+
+    <div class="ch-values ch-r4">
+      <div class="ch-value"><span class="ch-value__num">I</span><span class="ch-value__en">Faith</span><span class="ch-value__kr" data-i18n="value.faith.kr">신앙</span></div>
+      <div class="ch-value"><span class="ch-value__num">II</span><span class="ch-value__en">Technology</span><span class="ch-value__kr" data-i18n="value.tech.kr">기술</span></div>
+      <div class="ch-value"><span class="ch-value__num">III</span><span class="ch-value__en">Creation</span><span class="ch-value__kr" data-i18n="value.creation.kr">창작</span></div>
+    </div>
+
+    <div class="ch-hero__cta ch-r4">
+      <a class="ch-btn ch-btn--primary ch-btn--lg" href="#featured"><span data-i18n="hero.cta">대표 프로젝트 보기</span><svg class="ch-ic ch-arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+      <a class="ch-link ch-hide-m" href="#about" data-i18n="hero.secondary">소개 읽기</a>
+    </div>
+  </div>
+</section>
+
+<!-- NOW strip (statuses: verify before each deploy) -->
+<div class="ch-now">
+  <div class="ch-container ch-now__inner">
+    <span class="ch-label">NOW</span>
+    <ul class="ch-now__list">
+      <li data-i18n="now.1">루카바이블 Android 비공개 테스트 진행 중</li>
+      <li data-i18n="now.2">PrintFarmStudio 리뉴얼 진행 중</li>
+      <li data-i18n="now.3">단행본 《잿더미에서 일어선 나라》 집필 중</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================ 2. ABOUT ============================ -->
+<section id="about" class="ch-section ch-section--alt" aria-labelledby="about-title">
+  <div class="ch-container">
+    <div class="ch-split">
+      <div class="ch-split__head">
+        <p class="ch-label">01 — ABOUT</p>
+        <h2 id="about-title" class="ch-section-title" data-i18n="about.title">만드는 사람,<br>기록하는 사람.</h2>
+      </div>
+      <div class="ch-split__body ch-about__body">
+        <p class="ch-lead" data-i18n="about.lead">IDC에서 7년 동안 서버와 네트워크를 운영하며, 시스템이 멈추지 않게 지키는 법을 배웠습니다.</p>
+        <p class="ch-text" data-i18n="about.p1">지금은 AI와 바이브 코딩으로 앱과 자동화 시스템을 직접 만들고, 역사와 경제, 신앙에 관한 글을 씁니다. 1인 스튜디오 창조Lab에서는 3D 프린터로 손에 잡히는 제품을 제작합니다.</p>
+        <p class="ch-text" data-i18n="about.p2">분야는 달라도 출발점은 같습니다. 무엇을 위해 만드는지 먼저 묻고, 끝까지 완성합니다.</p>
       </div>
     </div>
-  </nav>
 
-  <!-- ===== Hero ===== -->
-  <section class="hero">
-    <div class="container hero-grid">
+    <div class="ch-pillars">
+      <div class="ch-pillar">
+        <div class="ch-pillar__head"><span class="ch-pillar__en">Faith</span><span class="ch-pillar__tag" data-i18n="pillar.faith.tag">I · 신앙</span></div>
+        <p data-i18n="pillar.faith">모든 작업의 방향을 정하는 기준입니다. 성경 번역과 말씀 콘텐츠로 이어집니다.</p>
+      </div>
+      <div class="ch-pillar">
+        <div class="ch-pillar__head"><span class="ch-pillar__en">Technology</span><span class="ch-pillar__tag" data-i18n="pillar.tech.tag">II · 기술</span></div>
+        <p data-i18n="pillar.tech">AI, 자동화, 앱 개발. 혼자서도 끝까지 완성할 수 있는 시스템을 설계합니다.</p>
+      </div>
+      <div class="ch-pillar">
+        <div class="ch-pillar__head"><span class="ch-pillar__en">Creation</span><span class="ch-pillar__tag" data-i18n="pillar.creation.tag">III · 창작</span></div>
+        <p data-i18n="pillar.creation">글, 음악, 영상, 3D 프린팅. 생각을 손에 잡히는 결과물로 옮깁니다.</p>
+      </div>
+    </div>
+
+    <dl class="ch-facts">
+      <div class="ch-fact"><dt>BACKGROUND</dt><dd data-i18n="fact.background">IDC 서버·네트워크 운영 7년</dd></div>
+      <div class="ch-fact"><dt>STUDIO</dt><dd data-i18n="fact.studio">창조Lab · 부천</dd></div>
+      <div class="ch-fact"><dt>LATEST RELEASE</dt><dd data-i18n="fact.release">루카바이블 iOS · 2026년 11월</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================ 3. FEATURED: LUCABIBLE ============================ -->
+<section id="featured" class="ch-feature" aria-labelledby="featured-title">
+  <div class="ch-container">
+    <div class="ch-feature__bar"><span class="ch-feature__label">02 — FEATURED<span class="ch-hide-m"> PROJECT</span></span><span>LUCABIBLE.APP</span></div>
+
+    <div class="ch-feature__grid">
+      <div class="ch-feature__head">
+        <h2 id="featured-title" class="ch-feature__title">LucaBible</h2>
+        <div class="ch-feature__sub">
+          <span class="ch-feature__kr">루카바이블</span>
+          <span class="ch-badge">GLOBAL BIBLE PLATFORM</span>
+        </div>
+      </div>
+
+      <!-- Drawn app mock. Shows 개역한글(public domain) and BSB(public domain) only.
+           Do NOT place 개역개정 text here before the license is signed. -->
+      <div class="ch-feature__art" aria-hidden="true">
+        <div class="ch-orbit"></div>
+        <div class="ch-disc"></div>
+        <div class="ch-phone">
+          <div class="ch-phone__top"><span class="ch-phone__book">창세기 1장</span><span class="ch-phone__chip">개역한글</span></div>
+          <div class="ch-phone__rule"></div>
+          <div class="ch-phone__verses">
+            <p><sup>1</sup>태초에 하나님이 천지를 창조하시니라</p>
+            <p><sup>2</sup>땅이 혼돈하고 공허하며 흑암이 깊음 위에 있고 하나님의 신은 수면에 운행하시니라</p>
+            <p class="is-hl"><sup>3</sup>하나님이 가라사대 빛이 있으라 하시매 빛이 있었고</p>
+            <p class="ch-hide-m"><sup>4</sup>그 빛이 하나님의 보시기에 좋았더라</p>
+          </div>
+          <div class="ch-phone__notice">개역개정 · 2027년 1월 제공 예정</div>
+          <div class="ch-phone__tabs"><span>루카현대어역</span><span class="is-on">개역한글</span><span>BSB</span></div>
+        </div>
+        <div class="ch-verse-card">
+          <div class="ch-verse-card__ref">GENESIS 1:1 — BSB</div>
+          <p>In the beginning God created the heavens and the earth.</p>
+        </div>
+      </div>
+
+      <div class="ch-feature__body">
+        <p class="ch-feature__slogan" data-i18n="feature.slogan">말씀을 읽고,<br>진리를 분별하다.</p>
+        <p class="ch-feature__desc" data-i18n="feature.desc">여러 언어와 역본의 성경을 한곳에서 읽고, 찾고, 통독하는 글로벌 성경 플랫폼입니다. 한국어 기본 역본은 개역개정으로 준비하고 있습니다. 매일 묵상 콘텐츠도 루카바이블 웹·앱을 통해 제공할 예정입니다.</p>
+
+        <ul class="ch-fx">
+          <li class="ch-fx__item"><div class="ch-fx__head"><span class="ch-fx__num">01</span><h3 class="ch-fx__title" data-i18n="fx.read.t">읽기</h3></div><p data-i18n="fx.read">여러 역본을 나란히 놓고 대조하며 읽기</p></li>
+          <li class="ch-fx__item"><div class="ch-fx__head"><span class="ch-fx__num">02</span><h3 class="ch-fx__title" data-i18n="fx.search.t">검색</h3></div><p data-i18n="fx.search">단어와 구절로 성경 전체에서 찾기</p></li>
+          <li class="ch-fx__item"><div class="ch-fx__head"><span class="ch-fx__num">03</span><h3 class="ch-fx__title" data-i18n="fx.plan.t">통독</h3></div><p data-i18n="fx.plan">읽기 계획에 따라 매일 이어 읽기</p></li>
+        </ul>
+
+        <dl class="ch-spec">
+          <div class="ch-spec__row"><dt data-i18n="spec.kdefault">한국어 기본</dt><dd><span class="ch-spec__main" data-i18n="spec.kdefault.v">개역개정</span><span class="ch-spec__note" data-i18n="spec.kdefault.n">2027년 1월 대한성서공회와 라이선스 체결 후 제공 예정</span></dd></div>
+          <div class="ch-spec__row"><dt data-i18n="spec.own">자체 번역</dt><dd><span class="ch-spec__main" data-i18n="spec.own.v">루카현대어역</span><span class="ch-spec__note" data-i18n="spec.own.n">BSB를 기준으로 직접 번역하는 현대어 역본</span></dd></div>
+          <div class="ch-spec__row"><dt data-i18n="spec.more">함께 읽기</dt><dd data-i18n="spec.more.v">개역한글판 · BSB</dd></div>
+          <div class="ch-spec__row"><dt data-i18n="spec.daily">매일 묵상</dt><dd data-i18n="spec.daily.v">루카바이블 웹·앱을 통해 제공 예정</dd></div>
+          <div class="ch-spec__row"><dt>iOS</dt><dd data-i18n="spec.ios">App Store 정식 출시</dd></div>
+          <div class="ch-spec__row"><dt data-i18n="spec.web">웹</dt><dd data-i18n="spec.web.v">lucabible.app 정식 운영 중</dd></div>
+          <div class="ch-spec__row"><dt>Android</dt><dd data-i18n="spec.android">비공개 테스트 진행 중</dd></div>
+        </dl>
+
+        <div class="ch-feature__actions">
+          <a class="ch-btn ch-btn--gold" href="https://apps.apple.com/kr/app/luca-bible-%EB%A3%A8%EC%B9%B4%EB%B0%94%EC%9D%B4%EB%B8%94/id6833385587" target="_blank" rel="noopener noreferrer"><span data-i18n="feature.appstore">App Store에서 보기</span><svg class="ch-ic ch-arrow ch-hide-m" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+          <a class="ch-btn ch-btn--outline-light" href="https://lucabible.app/ko" target="_blank" rel="noopener noreferrer">lucabible.app</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 4. PROJECTS (BENTO) ============================ -->
+<section id="projects" class="ch-section" aria-labelledby="projects-title">
+  <div class="ch-container">
+    <div class="ch-section-head">
+      <div class="ch-section-head__main">
+        <p class="ch-label">03 — PROJECTS</p>
+        <h2 id="projects-title" class="ch-section-title" data-i18n="projects.title">직접 만들고,<br>지금도 운영합니다.</h2>
+      </div>
+      <div class="ch-section-head__aside">
+        <p class="ch-text-sm" data-i18n="projects.desc">웹 도구, 실물 제품, 음악 플랫폼, 그리고 책. 기획부터 개발, 운영까지 혼자 맡고 있는 프로젝트입니다.</p>
+        <a class="ch-link ch-link--icon ch-hide-m" href="#projects"><span data-i18n="projects.all">전체 프로젝트 보기</span><svg class="ch-ic ch-ic--sm" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+      </div>
+    </div>
+
+    <div class="ch-bento">
+      <!-- P-01 -->
+      <a class="ch-card ch-card--pfs" href="https://printfarmstudio.com" target="_blank" rel="noopener noreferrer">
+        <!-- PrintFarmStudio banner (16:9 source, centered; frame stays 2:1 desktop / 16:10 mobile) -->
+        <div class="ch-media ch-media--wide"><img src="assets/img/projects/printfarmstudio-banner.webp" width="1600" height="900" alt="Print Farm Studio 배너 — Print Smarter. Build Better." data-i18n-attr="alt:p1.imgAlt" loading="lazy" decoding="async"></div>
+        <div class="ch-card__meta"><span class="ch-card__cat">3D PRINTING · WEB TOOL</span><span class="ch-card__no">P—01</span></div>
+        <h3 class="ch-card__title ch-card__title--lg">PrintFarmStudio <span class="ch-card__slash">/</span> 창조Lab</h3>
+        <p class="ch-card__text" data-i18n="p1.desc">3D 프린팅 공방을 위한 무료 계산기 사이트입니다. 원가·견적, 생산량·납기, 필라멘트 계산을 한국어와 영어로 제공합니다. 창조Lab에서는 Bambu Lab 프린터로 열대어 여과기와 키링을 생산해 스마트스토어와 쿠팡에서 판매합니다.</p>
+        <div class="ch-card__foot ch-hide-m">
+          <div class="ch-tags"><span class="ch-tag" data-i18n="p1.tag1">계산기</span><span class="ch-tag">Gumroad</span><span class="ch-tag" data-i18n="p1.tag3">스마트스토어</span></div>
+          <span class="ch-arrow-btn ch-arrow" aria-hidden="true"><svg class="ch-ic"><use href="#i-arrow-ur"/></svg></span>
+        </div>
+      </a>
+
+      <!-- P-02 -->
+      <a class="ch-card ch-card--navy ch-card--wave" href="#creative">
+        <div class="ch-card__meta"><span class="ch-card__cat">AI MUSIC</span><span class="ch-card__no">P—02</span></div>
+        <img class="ch-wave ch-wave--card" src="assets/img/waveform.svg" alt="">
+        <h3 class="ch-card__title">LucaWave</h3>
+        <p class="ch-card__text" data-i18n="p2.desc">AI로 작곡하는 찬양과 음악 플랫폼. 루카뮤직에서 새 이름으로 바뀌었습니다.</p>
+        <span class="ch-card__corner ch-arrow ch-hide-m" aria-hidden="true"><svg class="ch-ic"><use href="#i-arrow-ur"/></svg></span>
+      </a>
+
+      <!-- P-03 -->
+      <a class="ch-card ch-card--type" href="https://lucareading.app" target="_blank" rel="noopener noreferrer">
+        <div class="ch-card__meta"><span class="ch-card__cat">READING</span><span class="ch-card__no">P—03</span></div>
+        <h3 class="ch-card__title">LucaReading</h3>
+        <p class="ch-card__text" data-i18n="p3.desc">책을 끝까지 읽고, 읽은 내용을 자신의 말로 정리하도록 돕는 독서 기록 서비스입니다.</p>
+        <span class="ch-card__corner ch-arrow ch-hide-m" aria-hidden="true"><svg class="ch-ic"><use href="#i-arrow-ur"/></svg></span>
+      </a>
+
+      <!-- P-04 -->
+      <a class="ch-card ch-card--book" href="https://blog.naver.com/yaho0619/224518411778" target="_blank" rel="noopener noreferrer">
+        <!-- Book cover: draft design for the book in progress (3:4, object-fit: contain) -->
+        <div class="ch-media ch-media--cover"><img src="assets/img/books/rise-from-ashes-cover.webp" width="600" height="800" alt="《잿더미에서 일어선 나라》 표지 시안" data-i18n-attr="alt:p5.coverAlt" loading="lazy" decoding="async"></div>
+        <div class="ch-card--book__body">
+          <div class="ch-card__meta"><span class="ch-card__cat" data-i18n="p5.cat">BOOK · 집필 중</span><span class="ch-card__no ch-hide-m">P—04</span></div>
+          <h3 class="ch-card__title ch-card__title--kr" data-i18n="p5.title">잿더미에서 일어선 나라</h3>
+          <p class="ch-card__text" data-i18n="p5.desc">대한민국이 잿더미에서 다시 일어서기까지의 역사를 기록하는 단행본입니다.<span class="ch-hide-m"> 장별로 연재하며 한 권의 책으로 엮고 있습니다.</span></p>
+          <span class="ch-card__corner ch-arrow ch-hide-m" aria-hidden="true"><svg class="ch-ic"><use href="#i-arrow-ur"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 5. WRITING ============================ -->
+<section id="writing" class="ch-section ch-section--alt" aria-labelledby="writing-title">
+  <div class="ch-container ch-split">
+    <div class="ch-split__head ch-writing__head">
+      <p class="ch-label">04 — WRITING</p>
+      <h2 id="writing-title" class="ch-section-title" data-i18n="writing.title">말씀과 역사를<br>기록합니다.</h2>
+      <p class="ch-text ch-writing__intro" data-i18n="writing.desc">역사와 경제, 그리고 신앙을 주제로 글을 씁니다. 매일의 묵상부터 한 권의 책까지, 오래 남을 기록을 목표로 합니다.</p>
+      <a class="ch-link ch-link--icon ch-hide-m" href="https://blog.naver.com/yaho0619" target="_blank" rel="noopener noreferrer"><span data-i18n="writing.blog">루카 로그 블로그</span><svg class="ch-ic ch-ic--sm" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+    </div>
+    <div class="ch-split__body ch-writing__body">
+      <!-- LATEST: filled manually (not yet automated). data-feed hooks kept for future feed integration. -->
+      <a class="ch-card ch-latest" href="https://blog.naver.com/yaho0619/224521264077" target="_blank" rel="noopener noreferrer" data-placeholder="FEED_LATEST_POST">
+        <div class="ch-card__meta"><span class="ch-card__cat">LATEST</span><span class="ch-card__no" data-feed="date">2026.12.18</span></div>
+        <p class="ch-latest__title" data-feed="title" data-i18n="latest.title">가난한 부모들은 왜 자녀를 학교에 보냈을까?</p>
+        <p class="ch-card__text" data-feed="excerpt" data-i18n="latest.excerpt">《잿더미에서 일어선 나라》 제4편. 전쟁 직후 부모 세대의 희생과 의무교육, 교사와 해외 지원으로 넓어진 교육을 따라갑니다.</p>
+      </a>
+      <p class="ch-label ch-label--muted ch-hide-m" data-i18n="writing.series">기록하는 곳</p>
+      <ul class="ch-rows">
+        <li><a class="ch-row" href="https://blog.naver.com/yaho0619/224518411778" target="_blank" rel="noopener noreferrer"><span class="ch-row__cat">BOOK</span><span class="ch-row__title" data-i18n="row.book">잿더미에서 일어선 나라</span><span class="ch-row__src" data-i18n="row.book.src">단행본 연재</span></a></li>
+        <li><a class="ch-row" href="https://blog.naver.com/yaho0619" target="_blank" rel="noopener noreferrer"><span class="ch-row__cat">ESSAY</span><span class="ch-row__title" data-i18n="row.essay">신앙 에세이</span><span class="ch-row__src" data-i18n="row.essay.src">루카 로그</span></a></li>
+        <li><a class="ch-row" href="startup/index.html"><span class="ch-row__cat">GUIDE</span><span class="ch-row__title" data-i18n="row.guide">1인 제조·이커머스 창업 실무 백서</span><span class="ch-row__src">choiho.com</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 6. CREATIVE ============================ -->
+<section id="creative" class="ch-section" aria-labelledby="creative-title">
+  <div class="ch-container">
+    <p class="ch-label">05 — CREATIVE</p>
+    <h2 id="creative-title" class="ch-section-title" data-i18n="creative.title">소리와 영상으로<br>전하는 이야기.</h2>
+
+    <div class="ch-creative">
+      <div class="ch-music">
+        <div class="ch-music__label"><svg class="ch-ic ch-ic--sm" aria-hidden="true"><use href="#i-music"/></svg>MUSIC</div>
+        <h3 class="ch-music__title">LucaWave</h3>
+        <p class="ch-music__text" data-i18n="music.desc">AI 도구로 작곡하고 편곡하는 찬양과 음악. 말씀의 메시지를 멜로디에 담습니다.</p>
+        <img class="ch-wave ch-wave--lg" src="assets/img/waveform.svg" alt="">
+        <div class="ch-music__player">
+          <!-- Play links to the LucaWave platform. TXT_TRACK_TITLE still needs a representative track. -->
+          <a class="ch-play" href="https://lucawave.com" target="_blank" rel="noopener noreferrer" aria-label="LucaWave 재생" data-i18n-attr="aria-label:music.play"><svg class="ch-ic" aria-hidden="true"><use href="#i-play"/></svg></a>
+          <div><div class="ch-music__track ch-ph" data-placeholder="TXT_TRACK_TITLE" hidden>[대표곡 제목]</div><div class="ch-music__by">LUCAWAVE</div></div>
+        </div>
+        <a class="ch-link ch-link--icon ch-music__gallery" href="song/index.html" style="align-self:flex-start;margin-top:24px;color:var(--ch-feature-ink);border-bottom-color:var(--ch-feature-muted)"><span data-i18n="music.gallery">자작곡 갤러리</span><svg class="ch-ic ch-ic--sm" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+      </div>
+
+      <p class="ch-label ch-label--muted ch-only-m-block">YOUTUBE CHANNELS</p>
+      <div class="ch-channels">
+        <!-- Channel links: PLACEHOLDER hrefs. Thumbnails: replace .ch-media with <img> (16:9) -->
+        <!-- HIDDEN until the channel URL and thumbnail are confirmed (LINK_YT_LUCASTUDIO / IMG_YT_LUCASTUDIO)
+        <a class="ch-card ch-channel" href="#creative" data-placeholder="LINK_YT_LUCASTUDIO">
+          <div class="ch-media ch-media--video" data-placeholder="IMG_YT_LUCASTUDIO"><span class="ch-media__label" data-i18n="ch.thumb">채널 썸네일</span></div>
+          <div class="ch-channel__label ch-hide-m"><svg class="ch-ic ch-ic--xs" aria-hidden="true"><use href="#i-youtube"/></svg>YOUTUBE</div>
+          <h3 class="ch-channel__name" data-i18n="ch.1">루카스튜디오</h3>
+          <p class="ch-channel__desc" data-i18n="ch.1.d">AI · 바이브 코딩 · 자동화</p>
+        </a>
+        -->
+        <a class="ch-card ch-channel" href="https://www.youtube.com/@%EA%BC%B0%EB%8C%80%ED%98%B8" target="_blank" rel="noopener noreferrer">
+          <div class="ch-media ch-media--video"><img src="assets/img/channels/kkondaeho.jpg" width="1280" height="720" alt="꼰대호의 하루 유튜브 채널 배너" data-i18n-attr="alt:ch.2.img" loading="lazy"></div>
+          <div class="ch-channel__label ch-hide-m"><svg class="ch-ic ch-ic--xs" aria-hidden="true"><use href="#i-youtube"/></svg>YOUTUBE</div>
+          <h3 class="ch-channel__name" data-i18n="ch.2">꼰대호의 하루</h3>
+          <p class="ch-channel__desc" data-i18n="ch.2.d">소신은 지키고, 배움은 멈추지 않는다.</p>
+        </a>
+        <a class="ch-card ch-channel" href="https://www.youtube.com/@%EB%A3%A8%EC%B9%B4%EB%B0%94%EC%9D%B4%EB%B8%94" target="_blank" rel="noopener noreferrer">
+          <div class="ch-media ch-media--video"><img src="assets/img/channels/lucabible.jpg" width="1280" height="720" alt="루카바이블 유튜브 채널 배너" data-i18n-attr="alt:ch.3.img" loading="lazy"></div>
+          <div class="ch-channel__label ch-hide-m"><svg class="ch-ic ch-ic--xs" aria-hidden="true"><use href="#i-youtube"/></svg>YOUTUBE</div>
+          <h3 class="ch-channel__name" data-i18n="ch.3">루카바이블 | LUCA BIBLE</h3>
+          <p class="ch-channel__desc" data-i18n="ch.3.d">말씀 묵상과 성경 이야기</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 7. CONTACT ============================ -->
+<section id="contact" class="ch-section ch-contact" aria-labelledby="contact-title">
+  <div class="ch-container ch-contact__grid">
+    <div class="ch-contact__main">
+      <p class="ch-label">06 — CONTACT</p>
+      <h2 id="contact-title" class="ch-contact__title" data-i18n="contact.title">함께 만들 이야기가<br>있다면 들려주세요.</h2>
+      <a class="ch-contact__email" href="mailto:choiho0619@gmail.com"><span>choiho0619@gmail.com</span><svg class="ch-ic ch-ic--lg ch-hide-m" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+    </div>
+    <ul class="ch-social">
+      <li><a href="https://www.youtube.com/@%EB%A3%A8%EC%B9%B4%EB%B0%94%EC%9D%B4%EB%B8%94" target="_blank" rel="noopener noreferrer"><svg class="ch-ic" aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a></li>
+      <li><a href="https://www.linkedin.com/in/ho-choi-707bb6344/" target="_blank" rel="noopener noreferrer"><svg class="ch-ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+      <li><a href="https://github.com/choiho0619" target="_blank" rel="noopener noreferrer"><svg class="ch-ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+      <li><a href="https://blog.naver.com/yaho0619" target="_blank" rel="noopener noreferrer"><svg class="ch-ic" aria-hidden="true"><use href="#i-feather"/></svg><span data-i18n="social.blog">루카 로그</span></a></li>
+      <li><a href="https://choiho6.gumroad.com" target="_blank" rel="noopener noreferrer"><svg class="ch-ic" aria-hidden="true"><use href="#i-box"/></svg><span data-i18n="social.gumroad">Gumroad 스토어</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="ch-footer">
+  <div class="ch-container">
+    <div class="ch-footer__top">
       <div>
-        <div class="hero-eyebrow">
-          <span data-ko="버스 기사가 만든 AI 자동화 비즈니스" data-en="AI Automation Business Built by a Bus Driver">버스 기사가 만든 AI 자동화 비즈니스</span>
-          <span class="hero-eyebrow-sep">|</span>
-          <span id="visitor-count-box">
-            <span data-ko="방문자" data-en="VISITORS" style="color:var(--text-muted);font-size:12px;letter-spacing:0.08em;font-weight:700;">VISITORS</span>
-            <span id="visitor-count" style="color:var(--highlight);font-weight:700;">—</span>
-          </span>
-        </div>
-
-        <h1 data-ko="낮엔 버스 기사,<br><span class='highlight'>밤엔 바이브 코딩</span>"
-            data-en="By day, bus driver.<br><span class='highlight'>By night, vibe coding.</span>">
-          낮엔 버스 기사,<br>
-          <span class="highlight">밤엔 바이브 코딩</span>
-        </h1>
-
-        <p class="hero-text"
-           data-ko="IT 7년이 AI를 만나면 뭐가 되는지<br>직접 보여드립니다."
-           data-en="7 years in IT meets AI.<br>Watch what happens.">
-          IT 7년이 AI를 만나면 뭐가 되는지<br>
-          직접 보여드립니다.
-        </p>
-
-        <div class="button-group" style="display:grid; grid-template-columns: auto auto; gap: 12px; align-items: start;">
-          <!-- Primary CTA -->
-          <a href="https://smartstore.naver.com/createlab_shop" target="_blank" rel="noopener noreferrer"
-             class="btn btn-primary"
-             data-ko="창조Lab 스토어 방문" data-en="Visit CreateLab Store">창조Lab 스토어 방문</a>
-          <!-- Secondary CTA -->
-          <a href="https://blog.naver.com/yaho0619" target="_blank" rel="noopener noreferrer"
-             class="btn btn-secondary"
-             data-ko="나의 이야기(블로그)" data-en="My Story (Blog)">나의 이야기(블로그)</a>
-          <!-- 자작곡 버튼 -->
-          <a href="song/index.html"
-             class="btn btn-primary"
-             style="grid-column: 1;"
-             data-ko="자작곡 듣기 🎵" data-en="Original Songs 🎵">자작곡 듣기 🎵</a>
-        </div>
+        <div class="ch-footer__brand">CHOI HO<span class="ch-dot">.</span> <span class="ch-footer__kr">최호</span></div>
+        <p class="ch-footer__tagline">FAITH · TECHNOLOGY · CREATION</p>
       </div>
-
-      <div class="card-box" id="profile-card-box" style="position: relative; overflow: hidden; min-height: 480px;">
-        <!-- Profile View -->
-        <div id="profile-view" style="display: block;">
-          <div class="profile-image-wrapper">
-            <img src="profile_photo.jpg?v=1.0.2" alt="최호 프로필 사진" class="profile-image" fetchpriority="high" decoding="async">
-          </div>
-          <div class="stats-grid">
-            <div class="stat-card">
-              <div class="stat-label" data-ko="버스 운행 경력" data-en="Bus Driving">버스 운행 경력</div>
-              <div class="stat-number">10+</div>
-              <div class="stat-unit" data-ko="년 무사고" data-en="Yrs Accident-Free">년 무사고</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label" data-ko="IT 인프라 경력" data-en="IT Infrastructure">IT 인프라 경력</div>
-              <div class="stat-number">7</div>
-              <div class="stat-unit" data-ko="년 (넷마블 IDC)" data-en="Yrs (Netmarble IDC)">년 (넷마블 IDC)</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label" data-ko="3D 프린팅 정밀도" data-en="3D Print Precision">3D 프린팅 정밀도</div>
-              <div class="stat-number">0.1<span style="font-size:16px;">mm</span></div>
-              <div class="stat-unit" data-ko="공정 오차 이내" data-en="Process Tolerance">공정 오차 이내</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label" data-ko="AI 활용 도구" data-en="AI Tools">AI 활용 도구</div>
-              <div class="stat-number" style="font-size:16px;color:var(--text-main);">GPT · Claude<br>Gemini · Suno</div>
-              <div class="stat-unit" data-ko="워크플로우 구축" data-en="Workflow Built">워크플로우 구축</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Game Embed View -->
-        <div id="game-view" style="display: none; width: 100%; height: 100%; flex-direction: column;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
-            <h3 id="game-title" style="margin: 0; font-size: 16px; font-weight: 700; color: var(--highlight);">🎮 게임 중</h3>
-            <button id="close-game-btn" class="btn btn-secondary" style="padding: 4px 10px; font-size: 12px; border-radius: 8px; margin: 0;">프로필 보기 ↩</button>
-          </div>
-          <div style="flex-grow: 1; position: relative; width: 100%; height: 420px; border-radius: 12px; overflow: hidden; background: var(--bg-card-solid);">
-            <iframe id="game-iframe" src="" style="width: 100%; height: 100%; border: none; overflow: hidden;" scrolling="no"></iframe>
-          </div>
-        </div>
-      </div>
+      <nav aria-label="푸터 메뉴" data-i18n-attr="aria-label:nav.footer">
+        <ul class="ch-footer__nav">
+          <li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li>
+          <li><a href="#writing">Writing</a></li><li><a href="#creative">Creative</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </section>
+    <div class="ch-footer__bottom"><span>© 2026 CHOI HO.<span class="ch-hide-m"> ALL RIGHTS RESERVED.</span></span><span><a href="privacy.html" data-i18n="footer.privacy">개인정보처리방침</a> · VISITORS <span id="visitor-count">—</span></span><span>창조Lab · BUCHEON, KOREA</span></div>
+  </div>
+</footer>
 
-  <!-- ===== Values ===== -->
-  <section class="section-divider">
-    <div class="container">
-      <h2 class="section-title" data-ko="나를 움직이는 가치" data-en="Values That Drive Me">나를 움직이는 가치</h2>
-      <p class="section-desc"
-         data-ko="취미도, 기록도 아닙니다. 신념이 방향을 만들고, 방향이 시스템을 만듭니다."
-         data-en="Not hobbies. Not records. Beliefs make direction. Direction makes systems.">
-        취미도, 기록도 아닙니다. 신념이 방향을 만들고, 방향이 시스템을 만듭니다.
-      </p>
-      <div class="cards-grid">
-
-        <div class="info-card">
-          <div class="card-icon">🚌</div>
-          <h3 data-ko="본업과 책임감" data-en="Profession & Responsibility">본업과 책임감</h3>
-          <p data-ko="버스 핸들을 잡으면 승객 수십 명의 안전이 내 손에 달립니다. 10년 동안 무사고로 운행한 건 특별한 재능이 아니라, 매일 같은 기준을 지킨 결과입니다. 그 습관이 비즈니스에도 그대로 옮겨왔습니다."
-              data-en="When I hold the wheel, the safety of dozens of passengers is in my hands. 10 years accident-free isn't talent — it's showing up with the same standard every single day. That habit carried over to business.">
-            버스 핸들을 잡으면 승객 수십 명의 안전이 내 손에 달립니다. 10년 동안 무사고로 운행한 건 특별한 재능이 아니라, 매일 같은 기준을 지킨 결과입니다. 그 습관이 비즈니스에도 그대로 옮겨왔습니다.
-          </p>
-        </div>
-
-        <div class="info-card">
-          <div class="card-icon">🤖</div>
-          <h3 data-ko="창작과 분석의 기록" data-en="Creation & Analysis">창작과 분석의 기록</h3>
-          <p data-ko="루카피드는 뉴스를 자동으로 수집하고, AI가 대본을 쓰고, 영상이 혼자 유튜브에 올라갑니다. 제가 자는 동안에도요. 이 시스템을 혼자 만들었고, 지금도 고치고 있습니다."
-              data-en="Lucafeed automatically gathers news, AI writes the scripts, and videos upload to YouTube on their own. Even while I sleep. I built this system alone. Still improving it.">
-            루카피드는 뉴스를 자동으로 수집하고, AI가 대본을 쓰고, 영상이 혼자 유튜브에 올라갑니다. 제가 자는 동안에도요. 이 시스템을 혼자 만들었고, 지금도 고치고 있습니다.
-          </p>
-          <div class="card-actions">
-            <a href="https://www.youtube.com/@루카노트" target="_blank" class="btn btn-secondary"
-               data-ko="루카 노트 →" data-en="Luca Note →">루카 노트 →</a>
-            <a href="https://www.youtube.com/@루카스튜디오" target="_blank" class="btn btn-secondary"
-               data-ko="루카 스튜디오 →" data-en="Luca Studio →">루카 스튜디오 →</a>
-            <a href="https://lucafeed.com/" target="_blank" class="btn btn-primary"
-               data-ko="루카피드 →" data-en="Lucafeed →">루카피드 →</a>
-          </div>
-        </div>
-
-        <div class="info-card">
-          <div class="card-icon">🖨️</div>
-          <h3 data-ko="비즈니스와 정밀함" data-en="Business & Precision">비즈니스와 정밀함</h3>
-          <p data-ko="3D 프린터로 제품을 만들 때 0.1mm 오차가 납품 성패를 가릅니다. 버스 운행이나 서버 운영이나 결국 같은 원칙입니다. 기준을 정하고, 그 기준을 지키는 것."
-              data-en="When making products with a 3D printer, a 0.1mm error decides whether it ships or not. Driving a bus, running a server — same principle. Set a standard. Keep it.">
-            3D 프린터로 제품을 만들 때 0.1mm 오차가 납품 성패를 가릅니다. 버스 운행이나 서버 운영이나 결국 같은 원칙입니다. 기준을 정하고, 그 기준을 지키는 것.
-          </p>
-          <div class="card-actions">
-            <a href="https://smartstore.naver.com/createlab_shop" target="_blank"
-               class="btn btn-secondary"
-               data-ko="제품 확인하기 →" data-en="Check Products →">제품 확인하기 →</a>
-          </div>
-        </div>
-
-        <div class="info-card">
-          <div class="card-icon">🚀</div>
-          <h3 data-ko="창업 실무 백서" data-en="Startup Practice Whitepaper">창업 실무 백서</h3>
-          <p data-ko="사업자 내는 법, 스마트스토어 세팅, SEO로 제품 노출시키는 법. 전부 직접 해봤고, 잘된 것과 안 된 것 모두 기록해뒀습니다. 그게 이 백서입니다."
-              data-en="How to register a business, set up a Smart Store, get products found via SEO. I've done all of it. What worked and what didn't — both are recorded. That's what this whitepaper is.">
-            사업자 내는 법, 스마트스토어 세팅, SEO로 제품 노출시키는 법. 전부 직접 해봤고, 잘된 것과 안 된 것 모두 기록해뒀습니다. 그게 이 백서입니다.
-          </p>
-          <div class="card-actions">
-            <a href="startup/index.html" class="btn btn-primary"
-               data-ko="백서 읽어보기 →" data-en="Read Whitepaper →">백서 읽어보기 →</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Explore More ===== -->
-  <section class="section-divider">
-    <div class="container">
-      <h2 class="section-title" data-ko="더 알아보기" data-en="Explore More">더 알아보기</h2>
-      <p class="section-desc"
-         data-ko="각 페이지에서 제 여정, 작업물, 연락 방법을 자세히 확인해보세요."
-         data-en="Explore my journey, projects, and how to reach out on each page.">
-        각 페이지에서 제 여정, 작업물, 연락 방법을 자세히 확인해보세요.
-      </p>
-      <div class="explore-grid">
-        
-        <a href="about.html" class="explore-card">
-          <div class="explore-card-icon">👤</div>
-          <h3 data-ko="소개" data-en="About Me">소개</h3>
-          <p data-ko="IT 엔지니어 경력과 버스 기사 10년의 삶의 여정, 그리고 보유한 기술 역량들을 소개합니다."
-             data-en="Discover my 7 years of IT background, 10 years of bus driving, and certifications.">
-            IT 엔지니어 경력과 버스 기사 10년의 삶의 여정, 그리고 보유한 기술 역량들을 소개합니다.
-          </p>
-          <span class="explore-card-link" data-ko="스토리 보기 →" data-en="Read Story →">스토리 보기 →</span>
-        </a>
-
-        <a href="portfolio.html" class="explore-card">
-          <div class="explore-card-icon">💼</div>
-          <h3 data-ko="포트폴리오" data-en="Portfolio">포트폴리오</h3>
-          <p data-ko="AI 자동화 정부 소식 플랫폼 루카피드와 창조Lab 스토어, 유튜브 채널 등 실행 중인 비즈니스입니다."
-             data-en="Check out my automated platform Lucafeed, CreateLab e-commerce, and YouTube channels.">
-            AI 자동화 정부 소식 플랫폼 루카피드와 창조Lab 스토어, 유튜브 채널 등 실행 중인 비즈니스입니다.
-          </p>
-          <span class="explore-card-link" data-ko="포트폴리오 보기 →" data-en="View Portfolio →">포트폴리오 보기 →</span>
-        </a>
-
-        <a href="contact.html" class="explore-card">
-          <div class="explore-card-icon">✉️</div>
-          <h3 data-ko="제휴 및 문의" data-en="Contact & FAQ">제휴 및 문의</h3>
-          <p data-ko="협업 제안을 보내시거나, 자주 묻는 질문(FAQ)에 대한 답변을 확인하실 수 있습니다."
-             data-en="Send business proposals or check out answers to frequently asked questions.">
-            협업 제안을 보내시거나, 자주 묻는 질문(FAQ)에 대한 답변을 확인하실 수 있습니다.
-          </p>
-          <span class="explore-card-link" data-ko="문의하기 →" data-en="Get in Touch →">문의하기 →</span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Footer ===== -->
-  <footer>
-    <div class="footer-quote" data-ko='"기록은 결국 방향을 남긴다."' data-en='"Records leave direction."'>"기록은 결국 방향을 남긴다."</div>
-    <p class="footer-text"
-       data-ko="꾸준히 하면 쌓입니다. 그 기록이 여기 있습니다."
-       data-en="Consistency compounds. The record is here.">
-      꾸준히 하면 쌓입니다. 그 기록이 여기 있습니다.
-    </p>
-    <div class="footer-links">
-      <a href="privacy.html" data-ko="개인정보처리방침" data-en="Privacy Policy">개인정보처리방침</a>
-      <a href="https://blog.naver.com/yaho0619" target="_blank" data-ko="블로그" data-en="Blog">블로그</a>
-      <a href="startup/index.html" data-ko="창조Lab" data-en="CreateLab">창조Lab</a>
-    </div>
-    <div class="copyright">
-      © 2026 CHOI HO. ALL RIGHTS RESERVED.
-    </div>
-  </footer>
-
-  <script src="js/main.js?v=1.0.3"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+/* Visitor counter (preserved from the previous site): Cloudflare Pages Function /api/view + KV.
+   Counts a browser at most once per 24 hours. */
+(function () {
+  var el = document.getElementById('visitor-count');
+  if (!el || !window.fetch) return;
+  var KEY = 'visitor_counted', EXPIRE = 24 * 60 * 60 * 1000, last = null;
+  try { last = localStorage.getItem(KEY); } catch (e) {}
+  var isNew = !last || (Date.now() - parseInt(last, 10)) > EXPIRE;
+  fetch(isNew ? '/api/view' : '/api/view?readonly=true')
+    .then(function (res) { return res.ok ? res.json() : null; })
+    .then(function (data) {
+      if (!data || typeof data.value === 'undefined') return;
+      el.textContent = Number(data.value).toLocaleString();
+      if (isNew) { try { localStorage.setItem(KEY, Date.now().toString()); } catch (e) {} }
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>

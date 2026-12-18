@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 660" role="img" aria-label="새벽빛이 드는 서재 창문, 창살이 십자 모양을 이룬다">
+  <defs>
+    <linearGradient id="ch-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A5F86"/><stop offset="0.55" stop-color="#22405F"/><stop offset="1" stop-color="#182F48"/></linearGradient>
+    <linearGradient id="ch-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1EDE4" stop-opacity="0.16"/><stop offset="1" stop-color="#F1EDE4" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ch-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#946C49"/><stop offset="1" stop-color="#5E422B"/></linearGradient>
+  </defs>
+  <rect width="500" height="660" fill="#14283D"/>
+  <path d="M70 520 L70 240 A180 180 0 0 1 430 240 L430 520 Z" fill="url(#ch-sky)"/>
+  <circle cx="338" cy="150" r="2.4" fill="#E8D3A4"/>
+  <circle cx="168" cy="196" r="1.4" fill="#E8D3A4" opacity="0.7"/>
+  <circle cx="372" cy="232" r="1.2" fill="#E8D3A4" opacity="0.6"/>
+  <path d="M70 360 Q160 330 250 352 T430 340 L430 520 L70 520 Z" fill="#14283D" opacity="0.55"/>
+  <path d="M70 520 L430 520 L392 660 L-60 660 Z" fill="url(#ch-beam)"/>
+  <path d="M70 520 L70 240 A180 180 0 0 1 430 240 L430 520 Z" fill="none" stroke="#C2A36B" stroke-width="2.5"/>
+  <path d="M88 520 L88 242 A162 162 0 0 1 412 242 L412 520" fill="none" stroke="#C2A36B" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="250" y1="62" x2="250" y2="520" stroke="#C2A36B" stroke-width="3"/>
+  <line x1="70" y1="258" x2="430" y2="258" stroke="#C2A36B" stroke-width="3"/>
+  <rect x="44" y="518" width="412" height="12" rx="2" fill="#805C3D"/>
+  <rect x="0" y="588" width="500" height="72" fill="url(#ch-desk)"/>
+  <rect x="0" y="588" width="500" height="2" fill="#B08A62" opacity="0.6"/>
+  <path d="M92 584 Q132 570 172 578 L172 588 L92 588 Z" fill="#F1EDE4"/>
+  <path d="M172 578 Q212 570 252 584 L252 588 L172 588 Z" fill="#E4DCCB"/>
+  <line x1="172" y1="577" x2="172" y2="588" stroke="#C2A36B" stroke-width="1"/>
+  <rect x="318" y="568" width="118" height="20" rx="2" fill="#26313C"/>
+  <rect x="326" y="552" width="102" height="16" rx="2" fill="#805C3D"/>
+  <rect x="322" y="538" width="110" height="14" rx="2" fill="#C2A36B"/>
+  <rect x="322" y="538" width="110" height="2" fill="#F1EDE4" opacity="0.3"/>
+</svg>

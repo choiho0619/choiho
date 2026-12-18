@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark" data-lang="ko">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2HE87NL09E"></script>
@@ -20,46 +20,90 @@
   <meta property="og:title" content="스마트스토어 개설 및 통신판매업 신고 가이드">
   <meta property="og:description" content="본격적인 온라인 판매의 시작! 플랫폼 가입부터 법적 신고까지 한 번에 해결하세요.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://choiho0619.github.io/choiho/startup/smartstore-setup.html">
+  <meta property="og:url" content="https://choiho.com/startup/smartstore-setup.html">
   
-  <link rel="canonical" href="https://choiho0619.github.io/choiho/startup/smartstore-setup.html">
-  <link rel="stylesheet" href="../css/startup-article.css?v=1.0.1">
-  
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const themeToggleBtn = document.getElementById('theme-toggle-btn');
-      const htmlElement = document.documentElement;
-      const currentTheme = localStorage.getItem('theme') || 'dark';
-      htmlElement.setAttribute('data-theme', currentTheme);
-      updateToggleButton(currentTheme);
-
-      themeToggleBtn.addEventListener('click', () => {
-        const targetTheme = htmlElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        htmlElement.setAttribute('data-theme', targetTheme);
-        localStorage.setItem('theme', targetTheme);
-        updateToggleButton(targetTheme);
-      });
-
-      function updateToggleButton(theme) {
-        themeToggleBtn.textContent = theme === 'dark' ? '🌙' : '☀️';
-      }
-    });
-  </script>
+  <link rel="canonical" href="https://choiho.com/startup/smartstore-setup.html">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon-192.png">
+  <meta name="theme-color" content="#0E1B29">
+<!-- Theme bootstrap: runs before paint to avoid a flash of the wrong theme -->
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('ch-theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') {
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/article.css">
 </head>
-<body>
+<body class="ch-body">
 
-  <div class="theme-toggle">
-    <button class="theme-btn" id="theme-toggle-btn" aria-label="테마 변경">🌙</button>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<a class="ch-skip" href="#main" data-i18n="a11y.skip">본문 바로가기</a>
+
+<header class="ch-header">
+  <div class="ch-container ch-header__inner">
+    <a class="ch-logo" href="../">CHOI HO<span class="ch-dot">.</span></a>
+
+    <nav class="ch-nav" id="ch-nav" aria-label="주 메뉴" data-i18n-attr="aria-label:nav.label">
+      <ul class="ch-nav__list">
+        <li><a class="ch-nav__link" href="../">Home</a></li>
+        <li><a class="ch-nav__link" href="../#about">About</a></li>
+        <li><a class="ch-nav__link" href="../#projects">Projects</a></li>
+        <li><a class="ch-nav__link" href="../#writing">Writing</a></li>
+        <li><a class="ch-nav__link" href="../#creative">Creative</a></li>
+        <li><a class="ch-nav__link" href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="ch-header__actions">
+      <div class="ch-lang" role="group" aria-label="언어 선택" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="ch-lang__btn" data-lang-set="ko" aria-pressed="true">KO</button>
+        <button type="button" class="ch-lang__btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="ch-icon-btn ch-theme-toggle" data-theme-toggle aria-label="테마 전환">
+        <svg class="ch-ic ch-ic--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ch-ic ch-ic--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="ch-btn ch-btn--ghost ch-header__contact" href="../#contact">Contact</a>
+      <button type="button" class="ch-icon-btn ch-menu-toggle" data-menu-toggle aria-controls="ch-nav" aria-expanded="false" aria-label="메뉴 열기" data-i18n-attr="aria-label:nav.open">
+        <svg class="ch-ic ch-ic--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="ch-ic ch-ic--close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
   </div>
+</header>
 
-  <div class="container">
-    <header>
-      <a href="index.html" class="btn-back">← 전체 목차로 돌아가기</a>
-      <h1>3단계: 스마트스토어 개설 및<br>서류 검증</h1>
-      <p>온라인 상점을 열고 판매 자격을 획득하기</p>
-    </header>
+<main id="main" class="ch-guide__main">
+  <div class="ch-container">
+    <div class="ch-guide__inner">
+      <nav class="ch-guide__crumbs" aria-label="백서 이동" data-i18n-attr="aria-label:guide.navLabel">
+        <a class="ch-link ch-link--icon ch-guide__back" href="../#writing"><svg class="ch-ic ch-ic--sm" aria-hidden="true"><use href="#i-arrow-r"/></svg><span data-i18n="guide.back">Writing으로 돌아가기</span></a>
+        <a class="ch-link ch-link--icon" href="index.html"><span data-i18n="guide.toc">백서 전체 목차</span></a>
+      </nav>
 
-    <article>
+      <header class="ch-guide__head" lang="ko">
+        <p class="ch-label" data-i18n="guide.label">GUIDE — 창업 실무 백서</p>
+        <h1 class="ch-section-title">3단계: 스마트스토어 개설 및<br>서류 검증</h1>
+        <p class="ch-lead ch-guide__sub">온라인 상점을 열고 판매 자격을 획득하기</p>
+      </header>
+
+      <article class="ch-prose" lang="ko">
       <h2>플랫폼 선택: 왜 네이버 스마트스토어인가?</h2>
       <p>초기 창업자에게 스마트스토어는 가장 낮은 진입 장벽을 제공합니다. 입점 수수료가 없고, 네이버 검색 엔진과의 강력한 연동 덕분에 초기 유입을 확보하기 유리하기 때문입니다.</p>
 
@@ -79,7 +123,7 @@
 
       <h2>스마트스토어 입점 단계</h2>
       <ol>
-        <li><a href="https://sell.smartstore.naver.com/" target="_blank" style="color: var(--highlight); text-decoration: underline;">스마트스토어 센터 가입 (사업자 회원 선택)</a></li>
+        <li><a href="https://sell.smartstore.naver.com/" target="_blank" rel="noopener noreferrer" style="color: var(--highlight); text-decoration: underline;">스마트스토어 센터 가입 (사업자 회원 선택)</a></li>
         <li>기본 정보 입력 (상호명, 고객센터 번호 등)</li>
         <li>서류 심사 (사업자 등록증, 통장 사본 등 업로드)</li>
         <li>심사 완료 후 <strong>통신판매업 신고 번호</strong> 입력</li>
@@ -89,17 +133,33 @@
       <p>상호명은 한 번 정하면 변경이 제한될 수 있으므로 신중하게 결정해야 합니다. 또한, 제조 품목에 따라 추가적인 인증(KC인증 등)이 필요할 수 있으니 미리 확인이 필요합니다.</p>
     </article>
 
-    <div class="nav-footer">
-      <a href="bank-and-escrow.html" class="btn-back">← 2단계 다시 읽기</a>
-      <a href="product-upload-seo.html" class="btn-next">
-        4단계: 상품 업로드 및 SEO 읽기 →
-      </a>
+      <div class="ch-guide__nav" lang="ko">
+        <a href="bank-and-escrow.html" class="ch-btn ch-btn--ghost">← 2단계 다시 읽기</a>
+        <a href="product-upload-seo.html" class="ch-btn ch-btn--primary ch-btn--lg">4단계: 상품 업로드 및 SEO 읽기 →</a>
+      </div>
     </div>
-
-    <footer style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 60px;">
-      © 2026 CHOI HO. ALL RIGHTS RESERVED.
-    </footer>
   </div>
+</main>
 
+<footer class="ch-footer">
+  <div class="ch-container">
+    <div class="ch-footer__top">
+      <div>
+        <div class="ch-footer__brand">CHOI HO<span class="ch-dot">.</span> <span class="ch-footer__kr">최호</span></div>
+        <p class="ch-footer__tagline">FAITH · TECHNOLOGY · CREATION</p>
+      </div>
+      <nav aria-label="푸터 메뉴" data-i18n-attr="aria-label:nav.footer">
+        <ul class="ch-footer__nav">
+          <li><a href="../">Home</a></li><li><a href="../#about">About</a></li><li><a href="../#projects">Projects</a></li>
+          <li><a href="../#writing">Writing</a></li><li><a href="../#creative">Creative</a></li><li><a href="../#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="ch-footer__bottom"><span>© 2026 CHOI HO.<span class="ch-hide-m"> ALL RIGHTS RESERVED.</span></span><span><a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a></span><span>창조Lab · BUCHEON, KOREA</span></div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/main.js"></script>
 </body>
 </html>
