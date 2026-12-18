@@ -236,6 +236,8 @@
 .ch-writing__head { display: flex; flex-direction: column; align-items: flex-start; }
 .ch-writing__intro { margin-top: 32px; max-width: 440px; }
 .ch-writing__head .ch-link { margin-top: 32px; }
+.ch-writing__links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 32px; }
+.ch-writing__head .ch-writing__links .ch-link { margin-top: 0; }
 .ch-latest { padding: 32px; }
 .ch-latest__title { margin-top: 20px; font-family: var(--ch-font-serif-kr); font-size: 28px; line-height: 1.4; font-weight: 600; }
 .ch-latest .ch-card__text { margin-top: 12px; }

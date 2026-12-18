@@ -94,6 +94,7 @@ window.CH_I18N = {
     'writing.title': 'Recording the Word<br>and history.',
     'writing.desc': 'I write about history, economics and faith — from daily devotions to a full book, aiming for records that last.',
     'writing.blog': 'Luca Log blog',
+    'writing.medium': 'Medium · English Articles',
     'writing.series': 'WHERE I WRITE',
     'latest.title': 'Why did poor parents send their children to school?',
     'latest.excerpt': 'Part 4 of <i>A Nation Risen from the Ashes</i> (in Korean): the sacrifice of the postwar generation, compulsory education, and the teachers and foreign aid that widened schooling.',
@@ -124,6 +125,7 @@ window.CH_I18N = {
     'contact.title': 'Have something to build together?<br>I’d like to hear it.',
     'footer.privacy': 'Privacy Policy',
     'social.blog': 'Luca Log',
+    'social.medium': 'Medium · English Articles',
     'social.gumroad': 'Gumroad store'
   }
 };
